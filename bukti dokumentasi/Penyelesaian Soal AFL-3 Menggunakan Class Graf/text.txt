@@ -1,0 +1,15 @@
+File afl3.py digunakan untuk menyelesaikan seluruh soal AFL-3 dengan memanfaatkan
+metode-metode yang tersedia pada class Graf.
+Program ini mencakup analisis graf tak berarah, graf terarah berbobot, BFS,
+DFS, deteksi cycle, konektivitas graf, serta pencarian jalur
+terpendek menggunakan algoritma Dijkstra.
+
+Tujuan afl3.py:
+Implementasi teori graf secara akademik
+
+Menjawab:
+Derajat simpul
+Cycle
+Connected / Strongly Connected
+BFS & DFS
+Dijkstra

@@ -1,0 +1,17 @@
+File main.py digunakan sebagai contoh penggunaan dari class Graf.
+Program ini menunjukkan cara membuat objek graf, menambahkan simpul dan sisi
+berbobot, menampilkan visualisasi graf, menentukan jalur terpendek,
+serta menampilkan visualisasi jalur terpendek.
+
+Tujuan main.py:
+
+Menunjukkan fungsi dasar class Graf
+
+Membuktikan bahwa metode:
+add_node
+add_edge
+visualize_graph
+shortest_path
+visual_shortest_path
+
+berjalan dengan benar
